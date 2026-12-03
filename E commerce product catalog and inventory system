@@ -8,7 +8,7 @@ struct Product {
     float price;
     int quantity;
     Product* next;
-}; 
+};  
 
 const int SIZE = 10;
 Product* hashTable[SIZE] = {NULL};
