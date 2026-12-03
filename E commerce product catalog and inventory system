@@ -15,7 +15,7 @@ Product* hashTable[SIZE] = {NULL};
 
 int hashFunction(int id) {
     return id % SIZE;
-}
+} 
 
 void addProduct() {
     Product* newProduct = new Product;
